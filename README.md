@@ -1,4 +1,4 @@
-# CapybaraPet
+# CapyLock
 A productive capybara that keeps you accountable with focus timers, website blocking, a journal, and an action list!
 
 ## Install
